@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T05:39:07+05:00",
+  "updated_at": "2026-12-01T04:14:26+05:00",
   "keep_days": 2,
   "deadlines": [
     {
@@ -80,6 +80,13 @@
       "url": "https://uib.academo.kz/study/course/90789/answer-task/38284"
     },
     {
+      "id": "task-53340",
+      "title": "РОС",
+      "course": "Объектно-ориентированное программирование на языке JAVA 26/27 5 semester",
+      "due": "2026-12-02T03:48:35+05:00",
+      "url": "https://uib.academo.kz/study/course/90836/answer-task/53340"
+    },
+    {
       "id": "quiz-7414",
       "title": "Тест 14",
       "course": "Философия 26/27 5 semester",
@@ -113,6 +120,13 @@
       "course": "Базы данных и системы управления базами данных 26/27 5 semester",
       "due": "2026-12-07T12:35:09+05:00",
       "url": "https://uib.academo.kz/study/course/90833/answer-task/52317"
+    },
+    {
+      "id": "task-53341",
+      "title": "Контрольный срез",
+      "course": "Объектно-ориентированное программирование на языке JAVA 26/27 5 semester",
+      "due": "2026-12-08T10:00:22+05:00",
+      "url": "https://uib.academo.kz/study/course/90836/answer-task/53341"
     },
     {
       "id": "task-38285",
