@@ -1,21 +1,7 @@
 {
-  "updated_at": "2026-11-29T14:16:01+05:00",
+  "updated_at": "2026-11-30T05:39:07+05:00",
   "keep_days": 2,
   "deadlines": [
-    {
-      "id": "task-52713",
-      "title": "AWS Cloud Quest: Cloud Practitioner. Core Security Concepts. Задание 12",
-      "course": "Основы облачных технологий AWS 26/27 5 semester",
-      "due": "2026-11-27T23:59:59+05:00",
-      "url": "https://uib.academo.kz/study/course/90834/answer-task/52713"
-    },
-    {
-      "id": "task-52776",
-      "title": "Introduction to AWS Identity and Access Management (IAM)",
-      "course": "Основы облачных технологий AWS 26/27 5 semester",
-      "due": "2026-11-27T23:59:59+05:00",
-      "url": "https://uib.academo.kz/study/course/90834/answer-task/52776"
-    },
     {
       "id": "task-38274",
       "title": "Познание и творчество.",
