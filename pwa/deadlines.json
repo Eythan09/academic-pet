@@ -1,14 +1,7 @@
 {
-  "updated_at": "2026-12-03T18:12:40+05:00",
+  "updated_at": "2026-12-04T13:20:57+05:00",
   "keep_days": 2,
   "deadlines": [
-    {
-      "id": "task-53340",
-      "title": "РОС",
-      "course": "Объектно-ориентированное программирование на языке JAVA 26/27 5 semester",
-      "due": "2026-12-02T03:48:35+05:00",
-      "url": "https://uib.academo.kz/study/course/90836/answer-task/53340"
-    },
     {
       "id": "quiz-7414",
       "title": "Тест 14",
@@ -22,13 +15,6 @@
       "course": "Введение в машинное обучение 26/27 5 semester",
       "due": "2026-12-04T22:00:00+05:00",
       "url": "https://uib.academo.kz/study/course/90832/answer-task/52212"
-    },
-    {
-      "id": "task-49664",
-      "title": "Самостоятельная работа студента 2",
-      "course": "Введение в машинное обучение 26/27 5 semester",
-      "due": "2026-12-06T21:00:00+05:00",
-      "url": "https://uib.academo.kz/study/course/90832/answer-task/49664"
     },
     {
       "id": "task-49667",
@@ -50,6 +36,13 @@
       "course": "Объектно-ориентированное программирование на языке JAVA 26/27 5 semester",
       "due": "2026-12-08T10:00:22+05:00",
       "url": "https://uib.academo.kz/study/course/90836/answer-task/53341"
+    },
+    {
+      "id": "task-49664",
+      "title": "Самостоятельная работа студента 2",
+      "course": "Введение в машинное обучение 26/27 5 semester",
+      "due": "2026-12-09T21:00:00+05:00",
+      "url": "https://uib.academo.kz/study/course/90832/answer-task/49664"
     },
     {
       "id": "task-38285",
