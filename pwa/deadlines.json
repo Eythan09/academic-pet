@@ -1,14 +1,7 @@
 {
-  "updated_at": "2026-12-04T13:20:57+05:00",
+  "updated_at": "2026-12-05T12:27:34+05:00",
   "keep_days": 2,
   "deadlines": [
-    {
-      "id": "quiz-7414",
-      "title": "Тест 14",
-      "course": "Философия 26/27 5 semester",
-      "due": "2026-12-03T09:50:22+05:00",
-      "url": "https://uib.academo.kz/study/course/90789/test-info/7414"
-    },
     {
       "id": "task-52212",
       "title": "Средний балл практических занятий",
@@ -43,6 +36,13 @@
       "course": "Введение в машинное обучение 26/27 5 semester",
       "due": "2026-12-09T21:00:00+05:00",
       "url": "https://uib.academo.kz/study/course/90832/answer-task/49664"
+    },
+    {
+      "id": "quiz-10087",
+      "title": "Тест 15",
+      "course": "Философия 26/27 5 semester",
+      "due": "2026-12-10T09:50:20+05:00",
+      "url": "https://uib.academo.kz/study/course/90789/test-info/10087"
     },
     {
       "id": "task-38285",
