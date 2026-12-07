@@ -1,14 +1,7 @@
 {
-  "updated_at": "2026-12-05T12:27:34+05:00",
+  "updated_at": "2026-12-07T07:48:09+05:00",
   "keep_days": 2,
   "deadlines": [
-    {
-      "id": "task-52212",
-      "title": "Средний балл практических занятий",
-      "course": "Введение в машинное обучение 26/27 5 semester",
-      "due": "2026-12-04T22:00:00+05:00",
-      "url": "https://uib.academo.kz/study/course/90832/answer-task/52212"
-    },
     {
       "id": "task-49667",
       "title": "Выполнение заданий по ROS2",
@@ -29,13 +22,6 @@
       "course": "Объектно-ориентированное программирование на языке JAVA 26/27 5 semester",
       "due": "2026-12-08T10:00:22+05:00",
       "url": "https://uib.academo.kz/study/course/90836/answer-task/53341"
-    },
-    {
-      "id": "task-49664",
-      "title": "Самостоятельная работа студента 2",
-      "course": "Введение в машинное обучение 26/27 5 semester",
-      "due": "2026-12-09T21:00:00+05:00",
-      "url": "https://uib.academo.kz/study/course/90832/answer-task/49664"
     },
     {
       "id": "quiz-10087",
