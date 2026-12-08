@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T07:48:09+05:00",
+  "updated_at": "2026-12-08T19:07:42+05:00",
   "keep_days": 2,
   "deadlines": [
     {
@@ -45,11 +45,46 @@
       "url": "https://uib.academo.kz/study/course/90836/answer-task/53361"
     },
     {
+      "id": "task-38268",
+      "title": "ЕМТИХАН | ЭКЗАМЕН | EXAM",
+      "course": "Философия 26/27 5 semester",
+      "due": "2026-12-15T00:00:00+05:00",
+      "url": "https://uib.academo.kz/study/course/90789/answer-task/38268"
+    },
+    {
       "id": "task-38286",
       "title": "Философия сегодня: Современные вызовы",
       "course": "Философия 26/27 5 semester",
       "due": "2026-12-15T17:32:50+05:00",
       "url": "https://uib.academo.kz/study/course/90789/answer-task/38286"
+    },
+    {
+      "id": "task-54207",
+      "title": "ЕМТИХАН | ЭКЗАМЕН | EXAM",
+      "course": "Введение в машинное обучение 26/27 5 semester",
+      "due": "2026-12-17T00:00:00+05:00",
+      "url": "https://uib.academo.kz/study/course/90832/answer-task/54207"
+    },
+    {
+      "id": "task-54209",
+      "title": "ЕМТИХАН | ЭКЗАМЕН | EXAM",
+      "course": "Базы данных и системы управления базами данных 26/27 5 semester",
+      "due": "2026-12-19T00:00:00+05:00",
+      "url": "https://uib.academo.kz/study/course/90833/answer-task/54209"
+    },
+    {
+      "id": "task-54216",
+      "title": "ЕМТИХАН | ЭКЗАМЕН | EXAM",
+      "course": "Объектно-ориентированное программирование на языке JAVA 26/27 5 semester",
+      "due": "2026-12-23T00:00:00+05:00",
+      "url": "https://uib.academo.kz/study/course/90836/answer-task/54216"
+    },
+    {
+      "id": "task-54213",
+      "title": "ЕМТИХАН | ЭКЗАМЕН | EXAM",
+      "course": "Основы облачных технологий AWS 26/27 5 semester",
+      "due": "2026-12-25T00:00:00+05:00",
+      "url": "https://uib.academo.kz/study/course/90834/answer-task/54213"
     }
   ]
 }
