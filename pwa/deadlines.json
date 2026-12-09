@@ -1,14 +1,7 @@
 {
-  "updated_at": "2026-12-08T19:07:42+05:00",
+  "updated_at": "2026-12-09T05:55:14+05:00",
   "keep_days": 2,
   "deadlines": [
-    {
-      "id": "task-49667",
-      "title": "Выполнение заданий по ROS2",
-      "course": "Введение в машинное обучение 26/27 5 semester",
-      "due": "2026-12-06T21:11:00+05:00",
-      "url": "https://uib.academo.kz/study/course/90832/answer-task/49667"
-    },
     {
       "id": "task-52317",
       "title": "Контрольный срез знаний по материалам ВСК2",
@@ -38,11 +31,25 @@
       "url": "https://uib.academo.kz/study/course/90789/answer-task/38285"
     },
     {
+      "id": "task-54353",
+      "title": "Средний балл по занятиям с учетом посещаемости и активности",
+      "course": "Введение в машинное обучение 26/27 5 semester",
+      "due": "2026-12-11T00:59:47+05:00",
+      "url": "https://uib.academo.kz/study/course/90832/answer-task/54353"
+    },
+    {
       "id": "task-53361",
       "title": "Лекция ВСК 2",
       "course": "Объектно-ориентированное программирование на языке JAVA 26/27 5 semester",
       "due": "2026-12-11T08:34:58+05:00",
       "url": "https://uib.academo.kz/study/course/90836/answer-task/53361"
+    },
+    {
+      "id": "task-54354",
+      "title": "Контрольный срез знаний",
+      "course": "Введение в машинное обучение 26/27 5 semester",
+      "due": "2026-12-11T22:00:00+05:00",
+      "url": "https://uib.academo.kz/study/course/90832/answer-task/54354"
     },
     {
       "id": "task-38268",
