@@ -1,21 +1,7 @@
 {
-  "updated_at": "2026-12-10T23:47:30+05:00",
+  "updated_at": "2026-12-12T23:48:47+05:00",
   "keep_days": 2,
   "deadlines": [
-    {
-      "id": "quiz-10087",
-      "title": "Тест 15",
-      "course": "Философия 26/27 5 semester",
-      "due": "2026-12-10T09:50:20+05:00",
-      "url": "https://uib.academo.kz/study/course/90789/test-info/10087"
-    },
-    {
-      "id": "task-38285",
-      "title": "Философия религии.",
-      "course": "Философия 26/27 5 semester",
-      "due": "2026-12-10T19:01:28+05:00",
-      "url": "https://uib.academo.kz/study/course/90789/answer-task/38285"
-    },
     {
       "id": "task-54353",
       "title": "Средний балл по занятиям с учетом посещаемости и активности",
