@@ -1,28 +1,7 @@
 {
-  "updated_at": "2026-12-12T23:48:47+05:00",
+  "updated_at": "2026-12-15T15:57:21+05:00",
   "keep_days": 2,
   "deadlines": [
-    {
-      "id": "task-54353",
-      "title": "Средний балл по занятиям с учетом посещаемости и активности",
-      "course": "Введение в машинное обучение 26/27 5 semester",
-      "due": "2026-12-11T00:59:47+05:00",
-      "url": "https://uib.academo.kz/study/course/90832/answer-task/54353"
-    },
-    {
-      "id": "task-53361",
-      "title": "Лекция ВСК 2",
-      "course": "Объектно-ориентированное программирование на языке JAVA 26/27 5 semester",
-      "due": "2026-12-11T08:34:58+05:00",
-      "url": "https://uib.academo.kz/study/course/90836/answer-task/53361"
-    },
-    {
-      "id": "task-54354",
-      "title": "Контрольный срез знаний",
-      "course": "Введение в машинное обучение 26/27 5 semester",
-      "due": "2026-12-11T22:00:00+05:00",
-      "url": "https://uib.academo.kz/study/course/90832/answer-task/54354"
-    },
     {
       "id": "task-38286",
       "title": "Философия сегодня: Современные вызовы",
