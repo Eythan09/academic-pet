@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T15:57:21+05:00",
+  "updated_at": "2026-12-17T15:23:47+05:00",
   "keep_days": 2,
   "deadlines": [
     {
@@ -36,6 +36,13 @@
       "course": "Объектно-ориентированное программирование на языке JAVA 26/27 5 semester",
       "due": "2026-12-23T23:59:00+05:00",
       "url": "https://uib.academo.kz/study/course/90836/answer-task/54216"
+    },
+    {
+      "id": "task-54213",
+      "title": "ЕМТИХАН | ЭКЗАМЕН | EXAM",
+      "course": "Основы облачных технологий AWS 26/27 5 semester",
+      "due": "2026-12-25T23:59:00+05:00",
+      "url": "https://uib.academo.kz/study/course/90834/answer-task/54213"
     }
   ]
 }
