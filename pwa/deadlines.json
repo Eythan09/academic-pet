@@ -1,27 +1,13 @@
 {
-  "updated_at": "2026-12-17T15:23:47+05:00",
+  "updated_at": "2026-12-17T21:50:37+05:00",
   "keep_days": 2,
   "deadlines": [
-    {
-      "id": "task-38286",
-      "title": "Философия сегодня: Современные вызовы",
-      "course": "Философия 26/27 5 semester",
-      "due": "2026-12-15T17:32:50+05:00",
-      "url": "https://uib.academo.kz/study/course/90789/answer-task/38286"
-    },
     {
       "id": "task-38268",
       "title": "ЕМТИХАН | ЭКЗАМЕН | EXAM",
       "course": "Философия 26/27 5 semester",
       "due": "2026-12-15T23:59:00+05:00",
       "url": "https://uib.academo.kz/study/course/90789/answer-task/38268"
-    },
-    {
-      "id": "task-54207",
-      "title": "ЕМТИХАН | ЭКЗАМЕН | EXAM",
-      "course": "Введение в машинное обучение 26/27 5 semester",
-      "due": "2026-12-17T23:59:00+05:00",
-      "url": "https://uib.academo.kz/study/course/90832/answer-task/54207"
     },
     {
       "id": "task-54209",
