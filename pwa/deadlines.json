@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T06:15:48+05:00",
+  "updated_at": "2026-12-22T12:52:09+05:00",
   "keep_days": 2,
   "deadlines": [
     {
@@ -13,7 +13,7 @@
       "id": "task-54213",
       "title": "ЕМТИХАН | ЭКЗАМЕН | EXAM",
       "course": "Основы облачных технологий AWS 26/27 5 semester",
-      "due": "2026-12-25T23:59:00+05:00",
+      "due": "2027-09-24T20:00:00+05:00",
       "url": "https://uib.academo.kz/study/course/90834/answer-task/54213"
     }
   ]
