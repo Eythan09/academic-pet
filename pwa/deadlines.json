@@ -1,14 +1,7 @@
 {
-  "updated_at": "2026-12-18T02:01:36+05:00",
+  "updated_at": "2026-12-22T06:15:48+05:00",
   "keep_days": 2,
   "deadlines": [
-    {
-      "id": "task-54209",
-      "title": "ЕМТИХАН | ЭКЗАМЕН | EXAM",
-      "course": "Базы данных и системы управления базами данных 26/27 5 semester",
-      "due": "2026-12-19T23:59:00+05:00",
-      "url": "https://uib.academo.kz/study/course/90833/answer-task/54209"
-    },
     {
       "id": "task-54216",
       "title": "ЕМТИХАН | ЭКЗАМЕН | EXAM",
