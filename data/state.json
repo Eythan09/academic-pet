@@ -1,11 +1,9 @@
 {
   "known": [
-    "task-54213",
-    "task-54216"
+    "task-47307",
+    "task-54213"
   ],
-  "reminded": [
-    "task-54216"
-  ],
+  "reminded": [],
   "overdue_watch": {},
   "overdue_sent": []
 }

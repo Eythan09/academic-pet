@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-22T12:52:09+05:00",
+  "updated_at": "2026-12-23T20:57:50+05:00",
   "keep_days": 2,
   "deadlines": [
     {
-      "id": "task-54216",
-      "title": "ЕМТИХАН | ЭКЗАМЕН | EXAM",
-      "course": "Объектно-ориентированное программирование на языке JAVA 26/27 5 semester",
-      "due": "2026-12-23T23:59:00+05:00",
-      "url": "https://uib.academo.kz/study/course/90836/answer-task/54216"
+      "id": "task-47307",
+      "title": "ГЭК История Казахстана",
+      "course": "История Казахстана ЛС 1688",
+      "due": "2026-12-28T16:45:33+05:00",
+      "url": "https://uib.academo.kz/study/course/91382/answer-task/47307"
     },
     {
       "id": "task-54213",
