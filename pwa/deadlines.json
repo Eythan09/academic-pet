@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-23T20:57:50+05:00",
+  "updated_at": "2026-12-24T13:34:35+05:00",
   "keep_days": 2,
   "deadlines": [
+    {
+      "id": "task-54213",
+      "title": "ЕМТИХАН | ЭКЗАМЕН | EXAM",
+      "course": "Основы облачных технологий AWS 26/27 5 semester",
+      "due": "2026-12-24T20:00:00+05:00",
+      "url": "https://uib.academo.kz/study/course/90834/answer-task/54213"
+    },
     {
       "id": "task-47307",
       "title": "ГЭК История Казахстана",
       "course": "История Казахстана ЛС 1688",
       "due": "2026-12-28T16:45:33+05:00",
       "url": "https://uib.academo.kz/study/course/91382/answer-task/47307"
-    },
-    {
-      "id": "task-54213",
-      "title": "ЕМТИХАН | ЭКЗАМЕН | EXAM",
-      "course": "Основы облачных технологий AWS 26/27 5 semester",
-      "due": "2027-09-24T20:00:00+05:00",
-      "url": "https://uib.academo.kz/study/course/90834/answer-task/54213"
     }
   ]
 }
